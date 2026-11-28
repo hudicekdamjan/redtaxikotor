@@ -113,6 +113,7 @@ const me: Dict = {
     rights: 'Sva prava zadržana.',
     photos: 'Fotografije',
     morePhotos: 'Dodatne fotografije',
+    designedBy: 'Dizajn i izrada sajta',
     photoRights: 'Sva prava zaštićena',
   },
 
@@ -134,6 +135,19 @@ const me: Dict = {
         { title: 'Privatni izleti', text: 'Lovćen, Perast, Cetinje, Sveti Stefan, Skadarsko jezero, Rijeka Crnojevića i Žabljak.' },
         { title: 'Poslovni prevoz i događaji', text: 'Tačan prevoz za sastanke, hotele i posebne prilike.' },
       ],
+    },
+    popular: {
+      badge: 'Popularno',
+      airport: {
+        title: 'Aerodrom Tivat → Kotor Stari grad',
+        text: 'Po vozilu, do 4 osobe. Kotor → aerodrom: {s} € u sezoni, {o} € van sezone.',
+        cta: 'Rezervišite transfer',
+      },
+      cableCar: {
+        title: 'Kotor ⇄ Žičara',
+        text: 'Kotor → Žičara ili Žičara → Kotor · u jednom smjeru · po vozilu · do 4 osobe',
+        cta: 'Pozovite taxi',
+      },
     },
     airport: {
       eyebrow: 'Aerodromski transferi',
@@ -266,7 +280,10 @@ const me: Dict = {
     returnTime: 'Vrijeme preuzimanja za povratak',
     luggage: 'Prtljag (broj komada)',
     luggagePh: 'Izaberite…',
-    luggageHint: 'Koferi i torbe, najviše 6 po vozilu — da pošaljemo odgovarajuće vozilo.',
+    luggageHint: 'Najviše 4 komada po vozilu.',
+    luggageCombosTitle: 'Informativno, staju ove kombinacije:',
+    luggageCombos: ['2 srednja + 2 mala', '1 veliki + 1 srednji + 2 mala', '2 velika + 1 mali'],
+    luggageOther: 'Za sve ostalo opišite prtljag u dodatnim informacijama (opciono).',
     flight: 'Broj leta',
     flightPh: 'npr. JU 170',
     flightHint: 'Obavezno za aerodromske transfere — da preuzimanje uskladimo sa vašim letom.',
@@ -423,7 +440,7 @@ const me: Dict = {
       bothRides: 'Cijena za obje vožnje: od aerodroma do vašeg smještaja i nazad do aerodroma.',
       rule: 'Povratni transferi mogući su samo na teritoriji opština Kotor i Tivat. Za druge gradove (npr. Budva) vozimo samo u jednom smjeru.',
     },
-    notes: { perVehicle: 'po vozilu, do 4 osobe' },
+    notes: { perVehicle: 'po vozilu, u jednom pravcu, do 4 osobe' },
     intercity: { title: 'Međugradski transferi', text: 'Podgorica, Dubrovnik i drugi duži transferi.' },
     croatiaNote: 'Transferi u Hrvatsku: zbog hrvatskih propisa crnogorski taxi ne može da vozi putnike u Hrvatskoj. U koordinaciji sa našom partnerskom taxi kompanijom iz Dubrovnika, na graničnom prelazu prelazite u njihovo vozilo — sve organizujemo mi. Prikazane cijene su ukupne i uključuju i hrvatski dio puta.',
     excursions: { title: 'Privatni izleti', text: 'Povratna vožnja iz Kotora, cijena po vozilu, uključena 2 sata čekanja.' },
