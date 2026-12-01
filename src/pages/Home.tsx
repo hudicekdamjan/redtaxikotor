@@ -19,7 +19,7 @@ const SERVICE_LINKS: { key: PageKey; img: ImageKey; icon: typeof Car; hash?: str
   { key: 'taxi', img: 'kotorNight', icon: Car },
   { key: 'airport', img: 'tivatAirport', icon: Plane },
   { key: 'excursions', img: 'gospa', icon: Mountain },
-  { key: 'taxi', img: 'interior', icon: Briefcase },
+  { key: 'taxi', img: 'business', icon: Briefcase },
 ]
 const DESTINATIONS: { to: string; img: ImageKey }[] = [
   { to: 'Kotor Old Town', img: 'kotor' },

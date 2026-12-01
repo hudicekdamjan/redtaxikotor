@@ -27,7 +27,7 @@ export const IMAGES = {
   dobrota: { file: 'kotor-bay', w: 1440, h: 1800, alt: { en: 'Bay of Kotor with Dobrota along the shore at dusk', me: 'Bokokotorski zaliv i obala Dobrote u sumrak' } },
   tivatAirport: { file: 'tivat-airport', w: 1920, h: 1078, credit: 'Tivat Airport — Calistemon, CC BY-SA 4.0', alt: { en: 'Tivat Airport runway on Tivat Bay', me: 'Pista aerodroma Tivat uz Tivatski zaliv' } },
   tivat: { file: 'tivat', ...P, alt: { en: 'Tivat and Porto Montenegro', me: 'Tivat i Porto Montenegro' } },
-  interior: { file: 'interior', ...P, alt: { en: 'Interior of a Red Taxi Toyota Corolla', me: 'Enterijer Red Taxi vozila Toyota Corolla' } },
+  business: { file: 'business-lustica-bay', w: 1600, h: 1200, focus: '55% 62%', alt: { en: 'Red Taxi Toyota Corolla at the Luštica Bay Marina Village sign above the sea', me: 'Red Taxi Toyota Corolla kod natpisa Luštica Bay Marina Village iznad mora' } },
   perast: { file: 'perast', w: 1440, h: 1440, alt: { en: 'Perast on the Bay of Kotor at night', me: 'Perast u Bokokotorskom zalivu noću' } },
   perastPanorama: { file: 'perast-panorama', w: 1440, h: 1818, alt: { en: 'Perast waterfront at dusk', me: 'Obala Perasta u sumrak' } },
   svetiStefan: { file: 'sveti-stefan', w: 1008, h: 581, alt: { en: 'Sveti Stefan islet on the Budva Riviera', me: 'Ostrvo Sveti Stefan na Budvanskoj rivijeri' } },
@@ -35,7 +35,7 @@ export const IMAGES = {
   skadar: { file: 'skadar', w: 1920, h: 952, credit: 'Rijeka Crnojevića — Diego Delso, CC BY-SA 3.0', alt: { en: 'Bend of the Crnojević River seen from Pavlova strana', me: 'Meandar Rijeke Crnojevića sa Pavlove strane' } },
   budva: { file: 'budva', w: 1080, h: 729, alt: { en: 'Budva Old Town and marina at dusk', me: 'Stari grad Budva i marina u sumrak' } },
   skadarLake: { file: 'skadar-lake', w: 3840, h: 2563, credit: 'Skadarsko jezero — Miomir Magdevski, CC BY-SA 4.0', alt: { en: 'Traditional boats on Skadar Lake', me: 'Tradicionalni čamci na Skadarskom jezeru' } },
-  zabljak: { file: 'zabljak', w: 3840, h: 1941, credit: 'Crno jezero — Ingo Mehling, CC BY-SA 4.0', alt: { en: 'Black Lake (Crno jezero) and Međed peak near Žabljak, Durmitor', me: 'Crno jezero i vrh Međed kod Žabljaka, Durmitor' } },
+  zabljak: { file: 'zabljak-taxi', w: 1600, h: 1200, focus: '45% 70%', alt: { en: 'Red Taxi Toyota Corolla on the Durmitor ring road near Žabljak, below Sedlo peak', me: 'Red Taxi Toyota Corolla na durmitorskom prstenu kod Žabljaka, ispod vrhova Durmitora' } },
   gospa: { file: 'gospa-od-skrpjela', w: 1440, h: 1590, alt: { en: 'Our Lady of the Rocks and St. George islets in front of Perast', me: 'Ostrva Gospa od Škrpjela i Sveti Đorđe ispred Perasta' } },
 } satisfies Record<string, ImageDef>
 
