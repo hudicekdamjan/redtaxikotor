@@ -113,7 +113,7 @@ const me: Dict = {
     rights: 'Sva prava zadržana.',
     photos: 'Fotografije',
     morePhotos: 'Dodatne fotografije',
-    designedBy: 'Dizajn i izrada sajta',
+    designedBy: 'Dizajn i izrada sajta:',
     photoRights: 'Sva prava zaštićena',
   },
 

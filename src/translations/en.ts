@@ -111,7 +111,7 @@ const en = {
     rights: 'All rights reserved.',
     photos: 'Photos',
     morePhotos: 'Additional photos',
-    designedBy: 'Website designed & developed by',
+    designedBy: 'Website design & development:',
     photoRights: 'All rights reserved',
   },
 
