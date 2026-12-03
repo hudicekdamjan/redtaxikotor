@@ -60,7 +60,13 @@ export default function Header() {
     <header className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${solid ? 'bg-ink/95 shadow-lg backdrop-blur-md' : 'bg-gradient-to-b from-black/50 to-transparent'}`}>
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-ink">{t.common.skipToContent}</a>
       <div className="mx-auto flex h-[72px] max-w-site items-center justify-between gap-4 px-4 sm:px-6 lg:h-20">
-        <Link to={pathFor(lang, 'home')} className="text-white" aria-label="Red Taxi – Kotor · Tivat">
+        <Link
+          to={pathFor(lang, 'home')}
+          // Already on the home page the route does not change, so scroll to the top and close the menus here
+          onClick={() => { if (pathname === pathFor(lang, 'home')) { window.scrollTo(0, 0); setMenuOpen(false); setCallOpen(false) } }}
+          className="text-white"
+          aria-label="Red Taxi – Kotor · Tivat"
+        >
           <Logo />
         </Link>
 
