@@ -71,6 +71,8 @@ for (const pair of pages) {
     await mkdir(path.dirname(out), { recursive: true })
     await writeFile(out, html)
     console.log('prerendered', route)
+    // "/" serves dist/index.html: give crawlers the English home (canonical /en/) instead of an empty shell
+    if (route === '/en/') await writeFile(path.join(DIST, 'index.html'), html)
   }
 }
 await browser.close()
