@@ -6,7 +6,7 @@ export default function MunicipalityPicker({ value, onChange, error, name }: { v
   const { t } = useLang()
   return (
     <fieldset>
-      <legend className="text-sm font-semibold text-white">{t.form.municipalityLabel} <span className="text-red">*</span></legend>
+      <legend className="text-sm font-semibold text-white">{t.form.municipalityLabel} <span className="text-red-light">*</span></legend>
       <p className="mt-0.5 text-xs text-white/55">{t.form.municipalityHint}</p>
       <div className="mt-3 grid grid-cols-2 gap-3">
         {MUNICIPALITY_IDS.map((id) => {

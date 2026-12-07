@@ -45,7 +45,7 @@ export default function Footer() {
           </nav>
         </div>
 
-        <div className="mt-14 flex flex-col gap-4 border-t border-white/10 pt-6 text-xs text-white/45 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:items-center lg:gap-8">
+        <div className="mt-14 flex flex-col gap-4 border-t border-white/10 pt-6 text-xs text-white/60 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:items-center lg:gap-8">
           <p>© {new Date().getFullYear()} Red Taxi Kotor &amp; Tivat. {t.footer.rights}</p>
           {/* Studio credit: centred between copyright and photo credits on desktop, last on mobile */}
           <div className="order-last flex justify-center lg:order-none">

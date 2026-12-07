@@ -40,7 +40,7 @@ function PopularCard({ icon: Icon, badge, title, text, price, cta, href }: { ico
           <h3 className="mt-2 font-display text-xl font-extrabold leading-tight">{title}</h3>
           <p className="mt-1 text-sm leading-snug text-white/70">{text}</p>
         </div>
-        <span className="shrink-0 font-display text-4xl font-extrabold text-red">€{price}</span>
+        <span className="shrink-0 font-display text-4xl font-extrabold text-red-light">€{price}</span>
       </div>
       <a href={href} className="relative mt-4 inline-flex h-11 w-full items-center justify-center gap-2 rounded-xl bg-white text-sm font-bold uppercase tracking-wide text-ink transition hover:bg-red hover:text-white">{href === '#location' ? <Phone className="h-4 w-4" aria-hidden="true" /> : <ArrowRight className="h-4 w-4" aria-hidden="true" />}{cta}</a>
     </div>
@@ -84,7 +84,7 @@ export default function Home() {
           </div>
           <div className="relative animate-rise [animation-delay:150ms] lg:col-span-6">
             <div className="overflow-hidden rounded-[28px] shadow-lift ring-1 ring-white/15">
-              <Img name="car" priority sizes="(min-width:1024px) 600px, 100vw" className="aspect-[2/1] w-full object-cover" />
+              <Img name="car" priority sizes="(min-width:1024px) 400px, 100vw" className="aspect-[2/1] w-full object-cover" />
             </div>
             <div className="absolute -bottom-6 left-4 flex items-center gap-3 rounded-2xl bg-white px-4 py-3 shadow-lift sm:left-6">
               <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-red text-white"><Plane className="h-5 w-5" aria-hidden="true" /></span>
@@ -107,7 +107,7 @@ export default function Home() {
               const Icon = l.icon
               return (
                 <Link key={s.title} to={pathFor(lang, l.key)} className="group relative block overflow-hidden rounded-2xl bg-ink shadow-lift">
-                  <Img name={l.img} sizes="(min-width:1024px) 300px, (min-width:640px) 50vw, 100vw" className="aspect-[16/9] w-full object-cover opacity-80 sm:aspect-[4/3] transition duration-700 group-hover:scale-105 group-hover:opacity-100" />
+                  <Img name={l.img} sizes="(min-width:1024px) 400px, (min-width:640px) 50vw, 100vw" className="aspect-[16/9] w-full object-cover opacity-80 sm:aspect-[4/3] transition duration-700 group-hover:scale-105 group-hover:opacity-100" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" aria-hidden="true" />
                   <div className="absolute inset-x-0 bottom-0 p-5">
                     <Icon className="h-5 w-5 text-red" aria-hidden="true" />
@@ -242,7 +242,7 @@ export default function Home() {
         <Container className="grid gap-10 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-5">
             <h2 className="font-display text-4xl font-extrabold leading-tight sm:text-5xl">{h.contact.title}</h2>
-            <p className="mt-3 text-lg text-white/85">{h.contact.text}</p>
+            <p className="mt-3 text-lg text-white">{h.contact.text}</p>
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
             {MUNICIPALITY_IDS.map((id) => (

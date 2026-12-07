@@ -7,7 +7,7 @@ export default function Field({ label, htmlFor, required, optionalLabel, error, 
   return (
     <div className={className}>
       <label htmlFor={htmlFor} className="text-sm font-semibold text-white">
-        {label} {required ? <span className="text-red">*</span> : optionalLabel && <span className="font-normal text-white/45">({optionalLabel})</span>}
+        {label} {required ? <span className="text-red-light">*</span> : optionalLabel && <span className="font-normal text-white/60">({optionalLabel})</span>}
       </label>
       {children}
       {hint && !error && <div id={`${htmlFor}-hint`} className="mt-1.5 text-xs leading-snug text-white/55">{hint}</div>}

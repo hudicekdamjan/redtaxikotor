@@ -254,7 +254,7 @@ export default function BookingForm({ defaults, excursionName, idPrefix = 'bk' }
       )}
       {status === 'email' && <p role="status" className="flex items-start gap-2 rounded-xl bg-white/10 p-3 text-sm text-white"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-whatsapp" aria-hidden="true" />{t.form.successEmail}</p>}
 
-      <p className="flex items-start justify-center gap-1.5 text-center text-[11px] leading-relaxed text-white/40"><Lock className="mt-0.5 h-3 w-3 shrink-0" aria-hidden="true" />{direct ? t.form.privacyDirect : t.form.privacy}</p>
+      <p className="flex items-start justify-center gap-1.5 text-center text-[11px] leading-relaxed text-white/60"><Lock className="mt-0.5 h-3 w-3 shrink-0" aria-hidden="true" />{direct ? t.form.privacyDirect : t.form.privacy}</p>
     </form>
   )
 }

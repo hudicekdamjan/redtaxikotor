@@ -50,7 +50,7 @@ export default function ContactForm() {
       </button>
       <p className="flex items-start gap-2.5 rounded-xl bg-white/5 p-3.5 text-xs leading-relaxed text-white/75 ring-1 ring-white/10"><Info className="mt-0.5 h-4 w-4 shrink-0 text-red" aria-hidden="true" />{t.form.whyMailApp}</p>
       {sent && <p role="status" className="flex items-start gap-2 rounded-xl bg-white/10 p-3 text-sm text-white"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-whatsapp" aria-hidden="true" />{t.form.successEmail}</p>}
-      <p className="flex items-center justify-center gap-1.5 text-center text-[11px] text-white/40"><Lock className="h-3 w-3" aria-hidden="true" />{t.form.privacy}</p>
+      <p className="flex items-center justify-center gap-1.5 text-center text-[11px] text-white/60"><Lock className="h-3 w-3" aria-hidden="true" />{t.form.privacy}</p>
     </form>
   )
 }

@@ -9,7 +9,7 @@ export default function Img({ name, className = '', sizes = '100vw', priority = 
   return (
     <img
       src={imageUrl(img.file, 1600)}
-      srcSet={import.meta.env.VITE_SINGLE ? undefined : `${imageUrl(img.file, 800)} 800w, ${imageUrl(img.file, 1600)} 1600w`}
+      srcSet={import.meta.env.VITE_SINGLE ? undefined : `${imageUrl(img.file, 480)} 480w, ${imageUrl(img.file, 800)} 800w, ${imageUrl(img.file, 1600)} 1600w`}
       sizes={sizes}
       width={img.w}
       height={img.h}

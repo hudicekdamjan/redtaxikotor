@@ -4,12 +4,12 @@ export default {
   theme: {
     extend: {
       colors: {
-        red: { DEFAULT: '#D71920', dark: '#B3131A', soft: '#FDECEC' },
+        red: { DEFAULT: '#D71920', dark: '#B3131A', soft: '#FDECEC', light: '#FF8A8E' },
         ink: { DEFAULT: '#171717', 800: '#1F1F1F', 700: '#2A2A2A', 600: '#3A3A3A' },
         mist: '#F4F4F4',
-        stone: '#777777',
-        viber: '#7360F2',
-        whatsapp: '#1FAF54',
+        stone: '#6E6E6E',
+        viber: '#6A55E6',
+        whatsapp: '#17833F',
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],

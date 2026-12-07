@@ -94,6 +94,7 @@ export default function Header() {
               onClick={() => setCallOpen((v) => !v)}
               aria-expanded={callOpen}
               aria-haspopup="dialog"
+              aria-label={t.common.callTaxi}
               className="inline-flex h-11 items-center gap-2 rounded-full bg-red px-4 text-sm font-bold uppercase tracking-wide text-white shadow-[0_8px_24px_-8px_rgba(215,25,32,.8)] transition hover:bg-red-dark sm:px-5"
             >
               <Phone className="h-4 w-4" aria-hidden="true" />

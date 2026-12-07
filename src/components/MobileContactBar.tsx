@@ -20,7 +20,7 @@ export default function MobileContactBar() {
             {MUNICIPALITY_IDS.map((id) => (
               <button key={id} type="button" onClick={() => select(id)} className="flex h-12 items-center justify-center gap-2 rounded-xl bg-white/10 text-white ring-1 ring-white/15 active:bg-white/20">
                 <span className="text-sm font-bold uppercase tracking-wide">{t.common[id]}</span>
-                <span className="font-display text-base font-extrabold text-red">{MUNICIPALITIES[id].hotline}</span>
+                <span className="font-display text-base font-extrabold text-red-light">{MUNICIPALITIES[id].hotline}</span>
               </button>
             ))}
           </div>
