@@ -13,7 +13,7 @@ const en = {
     airport: {
       title: 'Tivat Airport Transfer & Kotor Airport Taxi | Red Taxi',
       description:
-        'Private Tivat Airport and Podgorica Airport transfers to Kotor, Budva, Perast, Herceg Novi and more. Published fixed route prices. Book online by email.',
+        'Private Tivat Airport transfers to Kotor, Budva, Perast, Herceg Novi and more. Published fixed route prices. Book online by email.',
     },
     excursions: {
       title: 'Private Excursions from Kotor – Lovćen, Perast, Cetinje, Žabljak | Red Taxi',
@@ -129,7 +129,7 @@ const en = {
       title: 'Transportation for every journey',
       items: [
         { title: 'Taxi Kotor & Tivat', text: 'Around town or to any city in Montenegro, day and night.' },
-        { title: 'Airport transfers', text: 'Tivat and Podgorica airports — published fixed prices per route.' },
+        { title: 'Airport transfers', text: 'Tivat Airport — published fixed prices per route.' },
         { title: 'Private excursions', text: 'Lovćen, Perast, Cetinje, Sveti Stefan, Skadar Lake, Rijeka Crnojevića and Žabljak.' },
         { title: 'Business & events', text: 'Punctual transport for meetings, hotels and special occasions.' },
       ],
@@ -228,14 +228,14 @@ const en = {
   airport: {
     hero: {
       eyebrow: 'Airport transfers',
-      title: 'Tivat & Podgorica airport transfers',
+      title: 'Tivat Airport transfers',
       subtitle: 'Private transfers from the arrivals hall straight to your hotel in Kotor, Budva, Perast, Herceg Novi and beyond.',
     },
     services: {
       eyebrow: 'Transfer services',
       title: 'From touchdown to your door',
       items: [
-        { title: 'Airport pickup', text: 'Pickup at Tivat Airport and Podgorica Airport arrivals.' },
+        { title: 'Airport pickup', text: 'Pickup at Tivat Airport arrivals.' },
         { title: 'Private transfers', text: 'Your own car — no shared shuttles and no waiting for other passengers.' },
         { title: 'Hotel transfers', text: 'Door-to-door between the airport and your hotel, villa or apartment.' },
         { title: 'Cruise port transfers', text: 'Transfers from the Kotor cruise port to the airport or across the coast.' },

@@ -13,9 +13,9 @@ const me: Dict = {
         'Taxi iz Kotora i Tivta — vožnje po gradu i do bilo kog grada u Crnoj Gori. Hoteli, poslovni i grupni prevoz uz profesionalne vozače. Kotor 19719, Tivat 19729.',
     },
     airport: {
-      title: 'Transfer aerodrom Tivat i aerodrom Podgorica | Red Taxi',
+      title: 'Transfer aerodrom Tivat i aerodromski taxi Kotor | Red Taxi',
       description:
-        'Privatni transferi sa aerodroma Tivat i Podgorica do Kotora, Budve, Perasta, Herceg Novog i drugih mjesta. Objavljene cijene po relaciji. Rezervacija online, emailom.',
+        'Privatni transferi sa aerodroma Tivat do Kotora, Budve, Perasta, Herceg Novog i drugih mjesta. Objavljene cijene po relaciji. Rezervacija online, emailom.',
     },
     excursions: {
       title: 'Privatni izleti iz Kotora – Lovćen, Perast, Cetinje, Žabljak | Red Taxi',
@@ -131,7 +131,7 @@ const me: Dict = {
       title: 'Prevoz za svako putovanje',
       items: [
         { title: 'Taxi Kotor i Tivat', text: 'Po gradu ili do bilo kog grada u Crnoj Gori, danju i noću.' },
-        { title: 'Aerodromski transferi', text: 'Aerodromi Tivat i Podgorica — unaprijed objavljene cijene po relaciji.' },
+        { title: 'Aerodromski transferi', text: 'Aerodrom Tivat — unaprijed objavljene cijene po relaciji.' },
         { title: 'Privatni izleti', text: 'Lovćen, Perast, Cetinje, Sveti Stefan, Skadarsko jezero, Rijeka Crnojevića i Žabljak.' },
         { title: 'Poslovni prevoz i događaji', text: 'Tačan prevoz za sastanke, hotele i posebne prilike.' },
       ],
@@ -230,14 +230,14 @@ const me: Dict = {
   airport: {
     hero: {
       eyebrow: 'Aerodromski transferi',
-      title: 'Transferi sa aerodroma Tivat i Podgorica',
+      title: 'Transferi sa aerodroma Tivat',
       subtitle: 'Privatni transferi od dolaznog terminala direktno do vašeg smještaja u Kotoru, Budvi, Perastu, Herceg Novom i dalje.',
     },
     services: {
       eyebrow: 'Transfer usluge',
       title: 'Od slijetanja do vaših vrata',
       items: [
-        { title: 'Doček na aerodromu', text: 'Preuzimanje na dolascima aerodroma Tivat i aerodroma Podgorica.' },
+        { title: 'Doček na aerodromu', text: 'Preuzimanje na dolascima aerodroma Tivat.' },
         { title: 'Privatni transferi', text: 'Vaše vozilo — bez zajedničkih šatlova i čekanja drugih putnika.' },
         { title: 'Transferi do hotela', text: 'Od vrata do vrata, između aerodroma i vašeg hotela, vile ili apartmana.' },
         { title: 'Transferi iz kruzerske luke', text: 'Transferi iz kruzerskog pristaništa u Kotoru do aerodroma ili duž primorja.' },
