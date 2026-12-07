@@ -57,9 +57,10 @@ export const FORM_ENDPOINT = `https://formsubmit.co/ajax/${BOOKING_EMAIL}`
 export const telHotline = (m: Municipality) => `tel:${m.hotline}`
 /** tel: link for the full mobile number (works from foreign SIM cards) */
 export const telMobile = (m: Municipality) => `tel:+${m.mobileE164}`
-/** Official WhatsApp click-to-chat link (optionally with a prefilled message) */
+/** Official WhatsApp click-to-chat link (optionally with a prefilled message).
+ *  api.whatsapp.com directly: wa.me redirects there and answers crawlers with 429 (reported as broken links). */
 export const whatsappLink = (m: Municipality, text?: string) =>
-  `https://wa.me/${m.mobileE164}${text ? `?text=${encodeURIComponent(text)}` : ''}`
+  `https://api.whatsapp.com/send?phone=${m.mobileE164}${text ? `&text=${encodeURIComponent(text)}` : ''}`
 /** Viber deep link – opens a chat with the full international number */
 export const viberLink = (m: Municipality) => `viber://chat?number=%2B${m.mobileE164}`
 /** Google Maps */

@@ -72,7 +72,8 @@ for (const pair of pages) {
     await writeFile(out, html)
     console.log('prerendered', route)
     // "/" serves dist/index.html: give crawlers the English home (canonical /en/) instead of an empty shell
-    if (route === '/en/') await writeFile(path.join(DIST, 'index.html'), html)
+    // hreflang dropped there: "/" is not one of the alternates, so keeping them reads as a conflict
+    if (route === '/en/') await writeFile(path.join(DIST, 'index.html'), html.replace(/<link rel="alternate" hreflang="[^"]*"[^>]*>\n?/g, ''))
   }
 }
 await browser.close()
